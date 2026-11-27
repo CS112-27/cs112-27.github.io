@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.24">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Dr Randy Johnson">
+<meta name="dcterms.date" content="2026-11-26">
+
+<title>CS 112 Syllabus – CS 112: Intro to Computer Music</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./Lectures/01_intro.html" rel="next">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dc55a5b9e770e841cd82e46aadbfb9b0.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b651517ce65839d647a86e2780455cfb.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dc55a5b9e770e841cd82e46aadbfb9b0.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2641b481724464e61c86985d8c912b6f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-4c6d65c679321d81af7ec8b61b1d5a24.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2641b481724464e61c86985d8c912b6f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Course Information</a></li><li class="breadcrumb-item"><a href="./index.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">CS 112 Syllabus</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+      <a href="./index.html" class="sidebar-logo-link">
+      </a>
+      <div class="sidebar-tools-main">
+    <a href="https://github.com/CS112-27/CourseInfo" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Course Information</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">CS 112 Syllabus</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Lecture Notes</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Lectures/01_intro.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Intro to Computer Music</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#welcome-to-cs-112-introduction-to-computer-music" id="toc-welcome-to-cs-112-introduction-to-computer-music" class="nav-link active" data-scroll-target="#welcome-to-cs-112-introduction-to-computer-music">Welcome to CS 112, Introduction to Computer Music</a>
+  <ul class="collapse">
+  <li><a href="#instructor-information" id="toc-instructor-information" class="nav-link" data-scroll-target="#instructor-information">Instructor Information</a></li>
+  <li><a href="#course-description" id="toc-course-description" class="nav-link" data-scroll-target="#course-description">Course Description</a>
+  <ul class="collapse">
+  <li><a href="#course-prerequisites" id="toc-course-prerequisites" class="nav-link" data-scroll-target="#course-prerequisites">Course Prerequisites</a></li>
+  <li><a href="#student-learning-outcomes" id="toc-student-learning-outcomes" class="nav-link" data-scroll-target="#student-learning-outcomes">Student Learning Outcomes</a></li>
+  <li><a href="#required-textbooks-and-technology" id="toc-required-textbooks-and-technology" class="nav-link" data-scroll-target="#required-textbooks-and-technology">Required Textbooks and Technology</a></li>
+  <li><a href="#grading-components" id="toc-grading-components" class="nav-link" data-scroll-target="#grading-components">Grading Components</a></li>
+  <li><a href="#grading-scale" id="toc-grading-scale" class="nav-link" data-scroll-target="#grading-scale">Grading Scale</a></li>
+  <li><a href="#course-outline" id="toc-course-outline" class="nav-link" data-scroll-target="#course-outline">Course Outline</a></li>
+  <li><a href="#modality" id="toc-modality" class="nav-link" data-scroll-target="#modality">Modality</a></li>
+  <li><a href="#attendance-policy" id="toc-attendance-policy" class="nav-link" data-scroll-target="#attendance-policy">Attendance Policy</a></li>
+  </ul></li>
+  <li><a href="#hood-academic-honor-code" id="toc-hood-academic-honor-code" class="nav-link" data-scroll-target="#hood-academic-honor-code">Hood Academic Honor Code</a>
+  <ul class="collapse">
+  <li><a href="#ai-use" id="toc-ai-use" class="nav-link" data-scroll-target="#ai-use">AI Use</a></li>
+  </ul></li>
+  <li><a href="#counseling-services" id="toc-counseling-services" class="nav-link" data-scroll-target="#counseling-services">Counseling Services</a></li>
+  <li><a href="#accessibility-services" id="toc-accessibility-services" class="nav-link" data-scroll-target="#accessibility-services">Accessibility Services</a></li>
+  <li><a href="#title-ix" id="toc-title-ix" class="nav-link" data-scroll-target="#title-ix">Title IX</a></li>
+  <li><a href="#hoods-commitment-to-its-core-values" id="toc-hoods-commitment-to-its-core-values" class="nav-link" data-scroll-target="#hoods-commitment-to-its-core-values">Hood’s Commitment to its Core Values</a></li>
+  <li><a href="#student-success-services" id="toc-student-success-services" class="nav-link" data-scroll-target="#student-success-services">Student Success Services</a></li>
+  <li><a href="#land-acknowledgement" id="toc-land-acknowledgement" class="nav-link" data-scroll-target="#land-acknowledgement">Land Acknowledgement</a></li>
+  <li><a href="#important-contacts" id="toc-important-contacts" class="nav-link" data-scroll-target="#important-contacts">Important Contacts</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/CS112-27/CourseInfo/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/CS112-27/CourseInfo/blob/main/index.qmd" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Course Information</a></li><li class="breadcrumb-item"><a href="./index.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">CS 112 Syllabus</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">CS 112 Syllabus</h1>
+<p class="subtitle lead">Spring 2027</p>
+</div>
+
+
+<div class="quarto-title-meta-author">
+  <div class="quarto-title-meta-heading">Author</div>
+  <div class="quarto-title-meta-heading">Affiliation</div>
+  
+    <div class="quarto-title-meta-contents">
+    <p class="author">Dr Randy Johnson </p>
+  </div>
+  <div class="quarto-title-meta-contents">
+        <p class="affiliation">
+            Hood College
+          </p>
+      </div>
+  </div>
+
+<div class="quarto-title-meta">
+
+      
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">November 26, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="general_course_materials/assets/hclogo_vertical_wireframe_navy.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="300"></p>
+</figure>
+</div>
+<section id="welcome-to-cs-112-introduction-to-computer-music" class="level1 unnumbered">
+<h1 class="unnumbered">Welcome to CS 112, Introduction to Computer Music</h1>
+<section id="instructor-information" class="level2">
+<h2 class="anchored" data-anchor-id="instructor-information">Instructor Information</h2>
+<ul>
+<li>Dr Randy Johnson</li>
+<li>Messaging: You can generally expect a response from me within 24 hours during the week and within 48 hours on the weekend.
+<ul>
+<li>I will respond most quickly to course-related queries through Blackboard messaging.</li>
+<li>For general queries, drop me an email at <a href="mailto:johnson@hood.edu">johnson@hood.edu</a>.</li>
+<li>You can also reach me by phone at (301) 696-3732 (no texts, sorry).</li>
+</ul></li>
+<li>Office hours:
+<ul>
+<li>I will be in my office, HT 254, on Tuesdays and Thursdays at 12:00 - 1:00 PM unless otherwise indicated on Blackboard.</li>
+<li>If the regular office hours don’t work for you, please <a href="https://outlook.office.com/bookwithme/user/cee63011344041989bb22546087a3650@hood.edu/meetingtype/gReHqpSI2kOaDmZdTIiTpg2?anonymous&amp;ismsaljsauthenabled&amp;ep=mlink">book a virtual office visit</a> with me at your convenience.</li>
+<li>I will also be available before and after class for questions</li>
+</ul></li>
+<li>Class Meeting Times:
+<ul>
+<li>T/R at 3:35 - 5:00 PM in HT 308G</li>
+</ul></li>
+</ul>
+</section>
+<section id="course-description" class="level2">
+<h2 class="anchored" data-anchor-id="course-description">Course Description</h2>
+<p>An introduction to the use of computers applied to music; using applications and developing computer programs to create, record and edit musical information. This course combines computational thinking, music theory and algorithmic composition. Topics include computational thinking, problem solving, programming in the Chuck language, impact of technology on society, and contemporary issues.</p>
+<!--
+### Core Elective
+
+*\<need to fill this in with the new language\>*
+-->
+<section id="course-prerequisites" class="level3">
+<h3 class="anchored" data-anchor-id="course-prerequisites">Course Prerequisites</h3>
+<p>At least MATH 099 or a Level II score on the math placement test or permission of the instructor. You should be comfortable using a computer to edit files and run windowing software programs. Prior music or computer programming experience is helpful but not required.</p>
+</section>
+<section id="student-learning-outcomes" class="level3">
+<h3 class="anchored" data-anchor-id="student-learning-outcomes">Student Learning Outcomes</h3>
+<ul>
+<li><p>Understand the history of computer music, its origins and relationship to traditional music.</p></li>
+<li><p>Learn about some of the key people whose contributions have enhanced and expanded music technology</p></li>
+<li><p>Gain an understanding of basic musical representation and characteristics of music.</p></li>
+<li><p>Become familiar with basic music theory, rhythm, composition and terminology.</p></li>
+<li><p>Learn about the use of computers in the context of contemporary music technology.</p></li>
+<li><p>Learn to program music and sound using the Chuck programming language.</p></li>
+<li><p>Learn about audio signal processing techniques to alter sound.</p></li>
+<li><p>Become familiar with some of the software tools used in digital audio workstations and music programming.</p></li>
+<li><p>Understand the social and legal issues involving copyright and digital rights management.</p></li>
+</ul>
+<p>Upon completion of this course, students will be able to</p>
+<ul>
+<li><p>Discuss how computer music began and the people who contributed to its development.</p></li>
+<li><p>Explain how sound and musical information is represented in computer hardware.</p></li>
+<li><p>Describe the difference between analog and digital signals.</p></li>
+<li><p>Use software tools to compose and perform musical selections.</p></li>
+<li><p>Describe the formats used to store sound and music.</p></li>
+<li><p>Describe what a digital audio workstation is and how it is used in music technology.</p></li>
+<li><p>Discuss pros and cons of digital rights management and the social implications of protecting artistic media through copyrights and artist representation.</p></li>
+</ul>
+</section>
+<section id="required-textbooks-and-technology" class="level3">
+<h3 class="anchored" data-anchor-id="required-textbooks-and-technology">Required Textbooks and Technology</h3>
+<p>The following two textbooks are the basis for all the course work encountered in this class.&nbsp; It is important you obtain a copy of both of these books as soon as possible to avoid delay in completing assignments.</p>
+<ul>
+<li><p><a href="https://www.amazon.com/dp/B09781S4RP/"><strong><em>Programming for Musicians and Digital Artists: Creating music with Chuck</em></strong></a>, Kapur, Ajay, Cook, Perry, Salazar, Spencer and Wang, Ge, Manning (2015). ISBN 978-1617291708 (<a href="https://catalog.fcpl.org/?section=frbr&amp;iid=1175201&amp;currentIndex=0&amp;frbrIndex=0&amp;view=frbrFormatDisplayDetailsTab&amp;facetFilters=%5B%5D">this book is also available for download from the Frederick County Public Library</a>)</p></li>
+<li><p><a href="https://www.amazon.com/dp/B0785LSHD9"><strong><em>Popular Music Digital Technology and Society</em></strong></a>, Prior, Nick, 2018. ISBN 978-1-84860-045-4</p></li>
+</ul>
+<p>You will need regular and dependable access to a computer and the internet. All registered students may use the on-campus computers and printers for this course if necessary. We will use Blackboard for activities, announcements, messaging, and assignments.</p>
+<p>The primary focus of this class is to learn computer programming techniques to produce and manipulate sound and music. The following software will be used for class assignments. This software is installed on the Windows lab systems in Hodson 308G. The software is free to download and install on your personal computing systems and it is recommended so that you have access to it outside of class. Class time will be allocated to work on installing these programs but if you are comfortable installing software on your computer, you can install these programs outside of class. Select the version appropriate for your system.</p>
+<ul>
+<li><p><a href="https://chuck.stanford.edu/release/">Chuck Programming Language</a> (<a href="https://chuck.stanford.edu/release/" class="uri">https://chuck.stanford.edu/release/</a>)</p></li>
+<li><p><a href="https://www.audacityteam.org/download/">Audacity Recording and Audio Editor</a> (<a href="https://www.audacityteam.org/download/" class="uri">https://www.audacityteam.org/download/</a>)</p></li>
+</ul>
+<p>Use of electronic devices during class is encouraged for course related activities, including exercises during lectures. Use of cell phones and other devices for other activities not related to the course is distracting and prohibited.</p>
+</section>
+<section id="grading-components" class="level3">
+<h3 class="anchored" data-anchor-id="grading-components">Grading Components</h3>
+<p>Homework will consist of readings, research, written discussions and small to medium programming projects using software introduced in class. Homework assignments are typically designed for you to apply concepts introduced in the textbook and lectures, and to investigate historical and biographical content related to the subject; however, you should also expect assignments to contain new material that will require you to research, study and prepare material before implementing the assignment.</p>
+<p>The written discussions are based on the book Popular Music Digital Technology and Society. You will be asked to write a response or discuss the topic presented in the assigned chapter. These discussions will be due about every other week.</p>
+<p>Most exercises will be small programming assignments based on the Chuck programming language. There will be a final project where you will create a musical program based on the programming techniques discussed and presented in lectures.</p>
+<p>There will be periodic quizzes (announced), mid-term and final exams.</p>
+<p>It is in your best interest to keep up with the lecture topics by reading the material in the textbooks and reviewing lecture materials. The general topics to be discussed are listed in the Course Schedule included in this syllabus. Supplemental information will be posted in Course Documents in Blackboard.</p>
+<p>Each assignment will have specific requirements. Please make sure you read and follow all directions on assignments. If you are not clear about an assignment, contact the professor before you do work that may not be required. Written assignments should be typewritten, grammar and spell checked if appropriate. In the event that an assignment requires a diagram or other object that is difficult to produce in software, a hand drawn and scanned version is acceptable. Grades are assigned based on correctness, completeness and presentation (organization and neatness).</p>
+<p>Each project assignment, discussion, quiz, mid-term and final exam is graded on a point system; the total number of points per assignment may vary. Full credit will be given for on-time formative work, so long as a good faith effort is made by the student. All other work will be accompanied by a rubric with the assignment on Blackboard.</p>
+<p>The following assignment weights will be applied for determining final grades.</p>
+<table class="caption-top table">
+<caption>Grade breakdown</caption>
+<thead>
+<tr class="header">
+<th>Component</th>
+<th>Proportion of final grade</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Exercises, discussions, project</td>
+<td>40%</td>
+</tr>
+<tr class="even">
+<td>Quizzes</td>
+<td>15%</td>
+</tr>
+<tr class="odd">
+<td>Midterm exam</td>
+<td>20%</td>
+</tr>
+<tr class="even">
+<td>Final exam</td>
+<td>25%</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="grading-scale" class="level3">
+<h3 class="anchored" data-anchor-id="grading-scale">Grading Scale</h3>
+<p>The scale used for final letter grades will be based on the weighted course average according to the following scale (as stated in the college catalog).</p>
+<table class="caption-top table">
+<caption>Grading Scale</caption>
+<tbody>
+<tr class="odd">
+<td></td>
+<td>A [100-93]</td>
+<td>A- (93-90]</td>
+</tr>
+<tr class="even">
+<td>B+ (90-87]</td>
+<td>B (87-83]</td>
+<td>B- (83-80]</td>
+</tr>
+<tr class="odd">
+<td>C+ (80-77]</td>
+<td>C (77-73]</td>
+<td>C- (73-70]</td>
+</tr>
+<tr class="even">
+<td>D+ (70-67]</td>
+<td>D (67-63]</td>
+<td>D- (63-60]</td>
+</tr>
+<tr class="odd">
+<td>F (60-0]</td>
+<td>S [100-70]</td>
+<td>U (70-0]</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="course-outline" class="level3">
+<h3 class="anchored" data-anchor-id="course-outline">Course Outline</h3>
+<p>This tentative outline of course topics and assignments may be modified at the discretion of faculty at any point during the semester AND it is the student’s responsibility to remain abreast of updates. See Blackboard for the most current schedule and assignment due dates.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 8%">
+<col style="width: 10%">
+<col style="width: 27%">
+<col style="width: 32%">
+<col style="width: 18%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td>Week</td>
+<td>Date</td>
+<td>Topic</td>
+<td>Readings</td>
+<td>Assignments</td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td>Jan 19 – 21</td>
+<td>Introduction to Computer Music</td>
+<td></td>
+<td>Exercise 1 due Jan 25</td>
+</tr>
+<tr class="odd">
+<td>2</td>
+<td>Jan 26 – Jan 28</td>
+<td>Introduction to Music and Music Theory<br>
+Introduction to Chuck Programming</td>
+<td>Chuck Book Ch. 0, Ch. 1 Sec 1.1 - 1.2<br>
+Popular Music Chapter 1</td>
+<td>Exercise 2 due Feb 15</td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>Feb 2 – 4</td>
+<td>Chuck Data Types and Variables<br>
+Time in Chuck</td>
+<td>Chuck Book Ch. 1 Sec 1.3 - 1.4</td>
+<td>Discussion 1 due Feb 8</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td>Feb 9 – 11</td>
+<td>Logic and Control Structures<br>
+Multiple Oscillators</td>
+<td>Chuck Book Ch. 1 Sec 1.5 -1.8<br>
+Popular Music Chapter 2</td>
+<td>Exercise 3 due Mar 1</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>Feb 16 – 18</td>
+<td>Chuck Standard Library<br>
+Chuck Math Library</td>
+<td>Chuck Book Ch. 2 Sec 2.1 - 2.2</td>
+<td>Discussion 2 due Feb 22</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>Feb 23 – Feb 25</td>
+<td>Stereo and Panning<br>
+Arrays and Compositional Data</td>
+<td>Chuck Book Ch. 2 Sec 2.3 - 2.5; Ch. 3 Sec 3.1 - 3.6<br>
+Popular Music Chapter 3</td>
+<td>Exercise 4 due Mar 22</td>
+</tr>
+<tr class="even">
+<td>7</td>
+<td>Mar 2 – 4</td>
+<td>Chuck Sound Files and Manipulation<br>
+Programming Drum Machines</td>
+<td>Chuck Book Ch. 4 Sec 4.1 - 4.8</td>
+<td><strong>Mid-term Exam (3/4)</strong><br>
+Discussion 3 due Mar 15</td>
+</tr>
+<tr class="odd">
+<td>Spring Break</td>
+<td>Mar 9 - 11</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Mar 16 – 18</td>
+<td>Introduction to Functions<br>
+Using Functions in Music</td>
+<td>Popular Music Chapter 4</td>
+<td>Exercise 5 due Mar 29</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Mar 23 – 25</td>
+<td>Recursion</td>
+<td>Chuck Book Ch. 5 Sec 5.1 - 5.3</td>
+<td>Discussion 4 due Mar 22</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>Mar 30 – Apr 1</td>
+<td>Chuck Unit Generators</td>
+<td>Chuck Book Ch. 5 Sec 5.4 - 5.6<br>
+Popular Music Chapter 5</td>
+<td>Exercise 6 due Apr 5<br>
+Project Assigned: due Apr 30</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>Apr 6 – 8</td>
+<td>Chuck Unit Generators for Signal Processing</td>
+<td>Chuck Book Ch. 6 Sec 6.1 - 6.3</td>
+<td>Discussion 5 due Apr 12</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>Apr 13 – 15</td>
+<td>Chuck STK Instruments</td>
+<td>Chuck Book Ch. 6 Sec 6.4 - 6.9<br>
+Popular Music Chapter 6</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>Apr 20 – 26</td>
+<td>Algorithmic Composition</td>
+<td>Chuck Book Ch. 7 Sec 7.1 - 7.9</td>
+<td>Discussion 6 due Apr 26</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>Apr 27 – 29</td>
+<td>Intellectual Property</td>
+<td>Popular Music Chapter 7</td>
+<td>Discussion 7 due May 10</td>
+</tr>
+<tr class="odd">
+<td>15</td>
+<td>May 5 - 11</td>
+<td>Final Exam Week</td>
+<td>Exam date TBD by Registrar</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="modality" class="level3">
+<h3 class="anchored" data-anchor-id="modality">Modality</h3>
+<p><em>In-person:</em> This course is being conducted as an in-person class and meets twice weekly. Lecture materials are designed for in-class presentation using PowerPoint. Some classes may feature demonstrations of concepts related to topics presented in lectures and many classes will involve you working with programming exercises. Each class may be recorded if it is feasible to do so. Recordings are limited to the presentation slides and accompanying lecture discussion.</p>
+<p>Links to class recordings will be posted in Blackboard accessible through the Panopto link. However, class recordings are generally not an adequate alternative to being present in class as they cannot adequately capture all relevant material.</p>
+<section id="late-policy" class="level4">
+<h4 class="anchored" data-anchor-id="late-policy">Late Policy</h4>
+<p>THERE IS NO EXCUSE FOR LATE ASSIGNMENTS. All assignments will be submitted online through Blackboard and are typically due Monday nights. Late assignments are generally not accepted, but exceptions may be made under certain conditions if you notify the professor prior to the due date and have a justified reason for not meeting the due date (i.e.&nbsp;medical excuses, recognized religious holidays, Hood College approved activities, or written work obligations).</p>
+<p>Due dates are assigned to keep you up-to-date in the course work and to prevent you from getting behind. Since the topics presented are progressive, meaning each one builds on previous knowledge, getting behind is detrimental to successful completion of the course.</p>
+<ul>
+<li>Assignments that are turned in after the scheduled due date will have their assignment grade reduced by one letter grade.</li>
+<li>Assignments received more than one week late will be reduced by 50% (i.e.&nbsp;will start with a grade of “F”) prior to being graded.</li>
+<li>Assignments that are more than two weeks late will not be accepted.</li>
+</ul>
+</section>
+</section>
+<section id="attendance-policy" class="level3">
+<h3 class="anchored" data-anchor-id="attendance-policy">Attendance Policy</h3>
+<p>Students are required to attend every session and are expected to log on frequently to Blackboard to review the week’s course material. Attendance will be taken weekly, and make up work may be assigned for excused absences. A 20% reduction in credit will be applied for late arrival (typically 10 minutes).</p>
+<p>Should classes be canceled by the college due to inclement weather or other reasons, class will be held online via Zoom if it is feasible to do so. A Blackboard announcement will be posted with information containing the details if this option is planned.</p>
+</section>
+</section>
+<section id="hood-academic-honor-code" class="level2">
+<h2 class="anchored" data-anchor-id="hood-academic-honor-code">Hood Academic Honor Code</h2>
+<p>As a place of honor and respect, all members of Hood College assume the obligation to maintain the principles of honesty, responsibility, and intellectual integrity in all activities related to their Hood College experience. Students are expected to adhere to the highest standards of academic honesty and integrity in all coursework and related matters. It is the responsibility of each student to support these values through maturity of thought, expression, and action. Members of the faculty and staff are available to assist students in this process. The Academic Judicial Council, which is comprised of undergraduate students and two elected faculty members, is chaired by Dean Paige Eager. If you have questions about the Academic Judicial Council or the Hood College Honor Code, please contact Dr.&nbsp;Jolene Sanders at <a href="mailto:sandersj@hood.edu">sandersj@hood.edu</a>. All Honor Code matters related to graduate courses and graduate students should be referred to Dean April Boulton at <a href="mailto:boulton@hood.edu">boulton@hood.edu</a>.</p>
+<section id="ai-use" class="level3">
+<h3 class="anchored" data-anchor-id="ai-use">AI Use</h3>
+<p>This course is Fully Human-Centered. In other words generative AI is not acceptable for any work associated with this class. The assignments in this class have been designed to challenge you to develop creativity, critical-thinking, and problem-solving skills. Using AI technology will limit your capacity to develop these skills and to meet the learning goals of this course. All work submitted for this course must be your own. Any use of generative AI tools (e.g.&nbsp;ChatGPT, Gemini, Claude, Copilot, DALL-E, …) when working on assignments is forbidden. Use of generative AI will be considered academic misconduct and subject to investigation.</p>
+<p>While policing of this policy is admittedly difficult, be aware that the information derived from these tools may be inaccurate or incomplete, or contain details that go beyond topics presented in class materials. With respect to computer programming, code produced by these tools is often incorrect and not in the format required for this class. It’s imperative that all work submitted for a grade should be your own. Any assignment that is found to have been plagiarized or to have used unauthorized AI tools may receive a zero and/or be reported for academic misconduct.</p>
+<p>Additionally, using AI to shortcut learning will put you at a severe disadvantage for quizzes and exams.</p>
+<p>Generally speaking, the use of Generative AI products have become widely available and commonly used to quickly compile information about numerous topics or provide example code. It’s use should always be approached with extreme caution. The information derived from these tools is based on previously published materials. Therefore, using these tools without proper citation can constitute plagiarism.</p>
+<p>Hood College recognizes the evolving landscape of generative artificial intelligence (AI) tools and their increasing use in higher education. Certain uses of such tools may be suitable to support and enhance scholarly activities in certain disciplines or in specific courses, assignments, or projects. At the same time, there are significant unresolved legal and ethical considerations about the use of these tools with respect to privacy, copyright, authorship and intellectual property that have direct academic integrity implications. Faculty and students are expected to maintain the highest standards of academic integrity and transparency in all scholarly activities, whether generative AI tools are used or not. Decisions, attribution and any guidance regarding the use of such AI tools rest with the course instructor and may vary according to the assignment within the context of a given discipline. Failure to comply with course AI policies/allowances, which includes improper citation, will result in consequences outlined in the Violations of Academic Conduct policy. Students are encouraged to visit the Hood Library Student Guide to Generative AI for additional information. If you have any questions about citation or about what constitutes academic integrity in this course or at Hood College, please feel free to contact me to discuss your concerns.</p>
+</section>
+</section>
+<section id="counseling-services" class="level2">
+<h2 class="anchored" data-anchor-id="counseling-services">Counseling Services</h2>
+<p>If you are feeling stressed, worried, or down during the semester, or if you notice signs of emotional distress in someone else, please reach out for support. Hood has many campus resources that are available to support you including:</p>
+<ul>
+<li><p>Hood Counseling Services – open M-F, 8:30AM-5:00PM, Apple Resource building, 1st floor, Rooms A &amp; C. Make your appointment online at hood.edu/counseling or drop in for a walk-in session. If you have questions about Counseling Services, email&nbsp;<a href="mailto:counselingservices@hood.edu">counselingservices@hood.edu</a></p></li>
+<li><p>NeighborHood Counseling Training Center (NCTC) - open M-Th, 12-8PM, Ruth Whitaker Holmes School of Behavioral Health, second floor. Make your appointment by emailing&nbsp;<a href="mailto:nctc@hood.edu">nctc@hood.edu</a>. If you have questions about NCTC, email&nbsp;<a href="mailto:nctc@hood.edu">nctc@hood.edu</a>.&nbsp;</p></li>
+</ul>
+<p>If you or someone you know needs to talk to a counselor right now, text or call 9-8-8 for a free, confidential conversation with a trained counselor 24/7.</p>
+</section>
+<section id="accessibility-services" class="level2">
+<h2 class="anchored" data-anchor-id="accessibility-services">Accessibility Services</h2>
+<p>Hood College is committed to reducing and/or removing barriers for students with disabilities. If you believe you need an accommodation to fully participate in this course, I encourage you to connect with&nbsp;<a href="mailto:accessibilityservices@hood.edu">accessibilityservices@hood.edu</a>&nbsp;or to visit&nbsp;<a href="http://www.hood.edu/accessibility" title="http://www.hood.edu/accessibility">hood.edu/accessibility</a>&nbsp;for more information. If you will be using accommodations in this class, please share your accommodation letter with me and contact me to discuss implementation of those accommodations.</p>
+</section>
+<section id="title-ix" class="level2">
+<h2 class="anchored" data-anchor-id="title-ix">Title IX</h2>
+<p>Hood College faculty are committed to helping create a safe and open learning environment for all students. If you (or someone you know) have experienced any form of sexual misconduct, including sexual assault, dating or domestic violence, or stalking, know that help and support are available. The College strongly encourages all members of the community to take action, seek support, and report incidents of sexual misconduct to the Title IX Coordinator. Please be aware that under Title IX of the Education Amendments of 1972, I am required to disclose information about such misconduct to the Title IX office. If you wish to speak to a confidential employee who does not have this reporting responsibility, you can contact the Dean of the Chapel (<a href="mailto:omalley@hood.edu">omalley@hood.edu</a>), counseling services (<a href="mailto:counselingservices@hood.edu">counselingservices@hood.edu</a>), or Frederick Health Services, 301-698-0182, option 1. For more information about reporting options and resources at Hood College and the community, please contact the Title IX Coordinator (<a href="mailto:titleIX@hood.edu">titleIX@hood.edu</a>).</p>
+</section>
+<section id="hoods-commitment-to-its-core-values" class="level2">
+<h2 class="anchored" data-anchor-id="hoods-commitment-to-its-core-values">Hood’s Commitment to its Core Values</h2>
+<p>In accordance with Hood College’s four pillars (Hope, Opportunity, Obligation, and Democracy), the College is proud of its diverse community, and we are committed to cultivating and strengthening an inclusive, tolerant, multi-cultural, and intellectually open community with equal opportunity for all. By encouraging and celebrating our differences, we create an environment that promotes freedom of thought and academic excellence. It is our goal to have a respectful and nurturing academic community that affirms the inherent worth and dignity of every individual, and celebrates the diverse backgrounds of all students, faculty and staff. We will strive to value each person for their uniqueness and difference and to encourage all community members to reach their fullest potential. &nbsp;</p>
+</section>
+<section id="student-success-services" class="level2">
+<h2 class="anchored" data-anchor-id="student-success-services">Student Success Services</h2>
+<p>Your success in this class matters to me, and I want us to work together to make sure you have the tools and support you need. To help with that, I use Blazer Navigate, a campus tool that allows faculty and staff to connect students with resources quickly when challenges arise. If I notice you may be having difficulty (such as with attendance, participation, or assignments/tests), I may send an Academic Alert through Blazer Navigate. This simply lets the right people, such as your academic advisor, the Student Success Center, your coach, the dean’s office, and/or other campus partners, know so we can support you.</p>
+<p>These alerts are not disciplinary. They are an early way to connect you with people and resources who care about your success, before small challenges become bigger ones. If you receive a message from me or from one of these campus partners, please take a moment to reply so we can work together to help you stay on track and reach your goals at Hood College.</p>
+</section>
+<section id="land-acknowledgement" class="level2">
+<h2 class="anchored" data-anchor-id="land-acknowledgement">Land Acknowledgement</h2>
+<p>Hood College acknowledges that it was established on lands in harmony with tribes of the Algonquian and Iroquois language families. Many tribes, including the Piscataway, Susquehannock, and Tuscarora tribes, passed through and resided in this region. Hood College recognizes this past and offers humble respect to the indigenous peoples of the past, present, and future connected to this place. </p>
+</section>
+<section id="important-contacts" class="level2">
+<h2 class="anchored" data-anchor-id="important-contacts">Important Contacts</h2>
+<p><strong>Assessment questions:</strong> Shaowei Wu, <a href="mailto:assessment@hood.edu">assessment@hood.edu</a></p>
+<p><strong>Campus Bookstore:</strong> <a href="https://hood.ecampus.com/" class="uri">https://hood.ecampus.com/</a></p>
+<p><strong>Chapel:</strong>&nbsp; Rev.&nbsp;Beth O’Malley, <a href="mailto:omalley@hood.edu">omalley@hood.edu</a></p>
+<p><strong>Counseling Services:</strong> <a href="mailto:counselingservices@hood.edu">counselingservices@hood.edu</a></p>
+<p><strong>Academic Judicial Chair:</strong> Jolene Sanders, <a href="mailto:sandersj@hood.edu">sandersj@hood.edu</a></p>
+<p><strong>Associate Provost and Dean of the Graduate School:</strong> Dr.&nbsp;April Boulton, <a href="mailto:boulton@hood.edu">boulton@hood.edu</a></p>
+<p><strong>Dean of Students</strong>: Dr.&nbsp;Demetrius Johnson, <a href="mailto:deanofstudents@hood.edu">deanofstudents@hood.edu</a></p>
+<p><strong>Dean of Student Success:</strong> Lisa Copenhaver, <a href="mailto:studentsuccess@hood.edu">studentsuccess@hood.edu</a></p>
+<p><strong>IT Help Desk:</strong> <a href="mailto:helpdesk@hood.edu">helpdesk@hood.edu</a></p>
+<p><strong>Instructional Technology:</strong> Jeff Welsh, <a href="mailto:welsh@hood.edu">welsh@hood.edu</a></p>
+<p><strong>Provost</strong>: Dr.&nbsp;Paige Eager, <a href="mailto:provost@hood.edu">provost@hood.edu</a></p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./Lectures/01_intro.html" class="pagination-link" aria-label="Intro to Computer Music">
+        <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Intro to Computer Music</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Copyright Randy Johnson, released under Creative Commons Attribution-ShareAlike 4.0.</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/CS112-27/CourseInfo/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/CS112-27/CourseInfo/blob/main/index.qmd" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

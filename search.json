@@ -1,0 +1,233 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "CS 112 Syllabus",
+    "section": "",
+    "text": "Welcome to CS 112, Introduction to Computer Music",
+    "crumbs": [
+      "Course Information",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>CS 112 Syllabus</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#instructor-information",
+    "href": "index.html#instructor-information",
+    "title": "CS 112 Syllabus",
+    "section": "Instructor Information",
+    "text": "Instructor Information\n\nDr Randy Johnson\nMessaging: You can generally expect a response from me within 24 hours during the week and within 48 hours on the weekend.\n\nI will respond most quickly to course-related queries through Blackboard messaging.\nFor general queries, drop me an email at johnson@hood.edu.\nYou can also reach me by phone at (301) 696-3732 (no texts, sorry).\n\nOffice hours:\n\nI will be in my office, HT 254, on Tuesdays and Thursdays at 12:00 - 1:00 PM unless otherwise indicated on Blackboard.\nIf the regular office hours don’t work for you, please book a virtual office visit with me at your convenience.\nI will also be available before and after class for questions\n\nClass Meeting Times:\n\nT/R at 3:35 - 5:00 PM in HT 308G",
+    "crumbs": [
+      "Course Information",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>CS 112 Syllabus</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#course-description",
+    "href": "index.html#course-description",
+    "title": "CS 112 Syllabus",
+    "section": "Course Description",
+    "text": "Course Description\nAn introduction to the use of computers applied to music; using applications and developing computer programs to create, record and edit musical information. This course combines computational thinking, music theory and algorithmic composition. Topics include computational thinking, problem solving, programming in the Chuck language, impact of technology on society, and contemporary issues.\n\n\nCourse Prerequisites\nAt least MATH 099 or a Level II score on the math placement test or permission of the instructor. You should be comfortable using a computer to edit files and run windowing software programs. Prior music or computer programming experience is helpful but not required.\n\n\nStudent Learning Outcomes\n\nUnderstand the history of computer music, its origins and relationship to traditional music.\nLearn about some of the key people whose contributions have enhanced and expanded music technology\nGain an understanding of basic musical representation and characteristics of music.\nBecome familiar with basic music theory, rhythm, composition and terminology.\nLearn about the use of computers in the context of contemporary music technology.\nLearn to program music and sound using the Chuck programming language.\nLearn about audio signal processing techniques to alter sound.\nBecome familiar with some of the software tools used in digital audio workstations and music programming.\nUnderstand the social and legal issues involving copyright and digital rights management.\n\nUpon completion of this course, students will be able to\n\nDiscuss how computer music began and the people who contributed to its development.\nExplain how sound and musical information is represented in computer hardware.\nDescribe the difference between analog and digital signals.\nUse software tools to compose and perform musical selections.\nDescribe the formats used to store sound and music.\nDescribe what a digital audio workstation is and how it is used in music technology.\nDiscuss pros and cons of digital rights management and the social implications of protecting artistic media through copyrights and artist representation.\n\n\n\nRequired Textbooks and Technology\nThe following two textbooks are the basis for all the course work encountered in this class.  It is important you obtain a copy of both of these books as soon as possible to avoid delay in completing assignments.\n\nProgramming for Musicians and Digital Artists: Creating music with Chuck, Kapur, Ajay, Cook, Perry, Salazar, Spencer and Wang, Ge, Manning (2015). ISBN 978-1617291708 (this book is also available for download from the Frederick County Public Library)\nPopular Music Digital Technology and Society, Prior, Nick, 2018. ISBN 978-1-84860-045-4\n\nYou will need regular and dependable access to a computer and the internet. All registered students may use the on-campus computers and printers for this course if necessary. We will use Blackboard for activities, announcements, messaging, and assignments.\nThe primary focus of this class is to learn computer programming techniques to produce and manipulate sound and music. The following software will be used for class assignments. This software is installed on the Windows lab systems in Hodson 308G. The software is free to download and install on your personal computing systems and it is recommended so that you have access to it outside of class. Class time will be allocated to work on installing these programs but if you are comfortable installing software on your computer, you can install these programs outside of class. Select the version appropriate for your system.\n\nChuck Programming Language (https://chuck.stanford.edu/release/)\nAudacity Recording and Audio Editor (https://www.audacityteam.org/download/)\n\nUse of electronic devices during class is encouraged for course related activities, including exercises during lectures. Use of cell phones and other devices for other activities not related to the course is distracting and prohibited.\n\n\nGrading Components\nHomework will consist of readings, research, written discussions and small to medium programming projects using software introduced in class. Homework assignments are typically designed for you to apply concepts introduced in the textbook and lectures, and to investigate historical and biographical content related to the subject; however, you should also expect assignments to contain new material that will require you to research, study and prepare material before implementing the assignment.\nThe written discussions are based on the book Popular Music Digital Technology and Society. You will be asked to write a response or discuss the topic presented in the assigned chapter. These discussions will be due about every other week.\nMost exercises will be small programming assignments based on the Chuck programming language. There will be a final project where you will create a musical program based on the programming techniques discussed and presented in lectures.\nThere will be periodic quizzes (announced), mid-term and final exams.\nIt is in your best interest to keep up with the lecture topics by reading the material in the textbooks and reviewing lecture materials. The general topics to be discussed are listed in the Course Schedule included in this syllabus. Supplemental information will be posted in Course Documents in Blackboard.\nEach assignment will have specific requirements. Please make sure you read and follow all directions on assignments. If you are not clear about an assignment, contact the professor before you do work that may not be required. Written assignments should be typewritten, grammar and spell checked if appropriate. In the event that an assignment requires a diagram or other object that is difficult to produce in software, a hand drawn and scanned version is acceptable. Grades are assigned based on correctness, completeness and presentation (organization and neatness).\nEach project assignment, discussion, quiz, mid-term and final exam is graded on a point system; the total number of points per assignment may vary. Full credit will be given for on-time formative work, so long as a good faith effort is made by the student. All other work will be accompanied by a rubric with the assignment on Blackboard.\nThe following assignment weights will be applied for determining final grades.\n\nGrade breakdown\n\n\nComponent\nProportion of final grade\n\n\n\n\nExercises, discussions, project\n40%\n\n\nQuizzes\n15%\n\n\nMidterm exam\n20%\n\n\nFinal exam\n25%\n\n\n\n\n\nGrading Scale\nThe scale used for final letter grades will be based on the weighted course average according to the following scale (as stated in the college catalog).\n\nGrading Scale\n\n\n\nA [100-93]\nA- (93-90]\n\n\nB+ (90-87]\nB (87-83]\nB- (83-80]\n\n\nC+ (80-77]\nC (77-73]\nC- (73-70]\n\n\nD+ (70-67]\nD (67-63]\nD- (63-60]\n\n\nF (60-0]\nS [100-70]\nU (70-0]\n\n\n\n\n\nCourse Outline\nThis tentative outline of course topics and assignments may be modified at the discretion of faculty at any point during the semester AND it is the student’s responsibility to remain abreast of updates. See Blackboard for the most current schedule and assignment due dates.\n\n\n\n\n\n\n\n\n\n\nWeek\nDate\nTopic\nReadings\nAssignments\n\n\n1\nJan 19 – 21\nIntroduction to Computer Music\n\nExercise 1 due Jan 25\n\n\n2\nJan 26 – Jan 28\nIntroduction to Music and Music Theory\nIntroduction to Chuck Programming\nChuck Book Ch. 0, Ch. 1 Sec 1.1 - 1.2\nPopular Music Chapter 1\nExercise 2 due Feb 15\n\n\n3\nFeb 2 – 4\nChuck Data Types and Variables\nTime in Chuck\nChuck Book Ch. 1 Sec 1.3 - 1.4\nDiscussion 1 due Feb 8\n\n\n4\nFeb 9 – 11\nLogic and Control Structures\nMultiple Oscillators\nChuck Book Ch. 1 Sec 1.5 -1.8\nPopular Music Chapter 2\nExercise 3 due Mar 1\n\n\n5\nFeb 16 – 18\nChuck Standard Library\nChuck Math Library\nChuck Book Ch. 2 Sec 2.1 - 2.2\nDiscussion 2 due Feb 22\n\n\n6\nFeb 23 – Feb 25\nStereo and Panning\nArrays and Compositional Data\nChuck Book Ch. 2 Sec 2.3 - 2.5; Ch. 3 Sec 3.1 - 3.6\nPopular Music Chapter 3\nExercise 4 due Mar 22\n\n\n7\nMar 2 – 4\nChuck Sound Files and Manipulation\nProgramming Drum Machines\nChuck Book Ch. 4 Sec 4.1 - 4.8\nMid-term Exam (3/4)\nDiscussion 3 due Mar 15\n\n\nSpring Break\nMar 9 - 11\n\n\n\n\n\n8\nMar 16 – 18\nIntroduction to Functions\nUsing Functions in Music\nPopular Music Chapter 4\nExercise 5 due Mar 29\n\n\n9\nMar 23 – 25\nRecursion\nChuck Book Ch. 5 Sec 5.1 - 5.3\nDiscussion 4 due Mar 22\n\n\n10\nMar 30 – Apr 1\nChuck Unit Generators\nChuck Book Ch. 5 Sec 5.4 - 5.6\nPopular Music Chapter 5\nExercise 6 due Apr 5\nProject Assigned: due Apr 30\n\n\n11\nApr 6 – 8\nChuck Unit Generators for Signal Processing\nChuck Book Ch. 6 Sec 6.1 - 6.3\nDiscussion 5 due Apr 12\n\n\n12\nApr 13 – 15\nChuck STK Instruments\nChuck Book Ch. 6 Sec 6.4 - 6.9\nPopular Music Chapter 6\n\n\n\n13\nApr 20 – 26\nAlgorithmic Composition\nChuck Book Ch. 7 Sec 7.1 - 7.9\nDiscussion 6 due Apr 26\n\n\n14\nApr 27 – 29\nIntellectual Property\nPopular Music Chapter 7\nDiscussion 7 due May 10\n\n\n15\nMay 5 - 11\nFinal Exam Week\nExam date TBD by Registrar\n\n\n\n\n\n\nModality\nIn-person: This course is being conducted as an in-person class and meets twice weekly. Lecture materials are designed for in-class presentation using PowerPoint. Some classes may feature demonstrations of concepts related to topics presented in lectures and many classes will involve you working with programming exercises. Each class may be recorded if it is feasible to do so. Recordings are limited to the presentation slides and accompanying lecture discussion.\nLinks to class recordings will be posted in Blackboard accessible through the Panopto link. However, class recordings are generally not an adequate alternative to being present in class as they cannot adequately capture all relevant material.\n\nLate Policy\nTHERE IS NO EXCUSE FOR LATE ASSIGNMENTS. All assignments will be submitted online through Blackboard and are typically due Monday nights. Late assignments are generally not accepted, but exceptions may be made under certain conditions if you notify the professor prior to the due date and have a justified reason for not meeting the due date (i.e. medical excuses, recognized religious holidays, Hood College approved activities, or written work obligations).\nDue dates are assigned to keep you up-to-date in the course work and to prevent you from getting behind. Since the topics presented are progressive, meaning each one builds on previous knowledge, getting behind is detrimental to successful completion of the course.\n\nAssignments that are turned in after the scheduled due date will have their assignment grade reduced by one letter grade.\nAssignments received more than one week late will be reduced by 50% (i.e. will start with a grade of “F”) prior to being graded.\nAssignments that are more than two weeks late will not be accepted.\n\n\n\n\nAttendance Policy\nStudents are required to attend every session and are expected to log on frequently to Blackboard to review the week’s course material. Attendance will be taken weekly, and make up work may be assigned for excused absences. A 20% reduction in credit will be applied for late arrival (typically 10 minutes).\nShould classes be canceled by the college due to inclement weather or other reasons, class will be held online via Zoom if it is feasible to do so. A Blackboard announcement will be posted with information containing the details if this option is planned.",
+    "crumbs": [
+      "Course Information",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>CS 112 Syllabus</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#hood-academic-honor-code",
+    "href": "index.html#hood-academic-honor-code",
+    "title": "CS 112 Syllabus",
+    "section": "Hood Academic Honor Code",
+    "text": "Hood Academic Honor Code\nAs a place of honor and respect, all members of Hood College assume the obligation to maintain the principles of honesty, responsibility, and intellectual integrity in all activities related to their Hood College experience. Students are expected to adhere to the highest standards of academic honesty and integrity in all coursework and related matters. It is the responsibility of each student to support these values through maturity of thought, expression, and action. Members of the faculty and staff are available to assist students in this process. The Academic Judicial Council, which is comprised of undergraduate students and two elected faculty members, is chaired by Dean Paige Eager. If you have questions about the Academic Judicial Council or the Hood College Honor Code, please contact Dr. Jolene Sanders at sandersj@hood.edu. All Honor Code matters related to graduate courses and graduate students should be referred to Dean April Boulton at boulton@hood.edu.\n\nAI Use\nThis course is Fully Human-Centered. In other words generative AI is not acceptable for any work associated with this class. The assignments in this class have been designed to challenge you to develop creativity, critical-thinking, and problem-solving skills. Using AI technology will limit your capacity to develop these skills and to meet the learning goals of this course. All work submitted for this course must be your own. Any use of generative AI tools (e.g. ChatGPT, Gemini, Claude, Copilot, DALL-E, …) when working on assignments is forbidden. Use of generative AI will be considered academic misconduct and subject to investigation.\nWhile policing of this policy is admittedly difficult, be aware that the information derived from these tools may be inaccurate or incomplete, or contain details that go beyond topics presented in class materials. With respect to computer programming, code produced by these tools is often incorrect and not in the format required for this class. It’s imperative that all work submitted for a grade should be your own. Any assignment that is found to have been plagiarized or to have used unauthorized AI tools may receive a zero and/or be reported for academic misconduct.\nAdditionally, using AI to shortcut learning will put you at a severe disadvantage for quizzes and exams.\nGenerally speaking, the use of Generative AI products have become widely available and commonly used to quickly compile information about numerous topics or provide example code. It’s use should always be approached with extreme caution. The information derived from these tools is based on previously published materials. Therefore, using these tools without proper citation can constitute plagiarism.\nHood College recognizes the evolving landscape of generative artificial intelligence (AI) tools and their increasing use in higher education. Certain uses of such tools may be suitable to support and enhance scholarly activities in certain disciplines or in specific courses, assignments, or projects. At the same time, there are significant unresolved legal and ethical considerations about the use of these tools with respect to privacy, copyright, authorship and intellectual property that have direct academic integrity implications. Faculty and students are expected to maintain the highest standards of academic integrity and transparency in all scholarly activities, whether generative AI tools are used or not. Decisions, attribution and any guidance regarding the use of such AI tools rest with the course instructor and may vary according to the assignment within the context of a given discipline. Failure to comply with course AI policies/allowances, which includes improper citation, will result in consequences outlined in the Violations of Academic Conduct policy. Students are encouraged to visit the Hood Library Student Guide to Generative AI for additional information. If you have any questions about citation or about what constitutes academic integrity in this course or at Hood College, please feel free to contact me to discuss your concerns.",
+    "crumbs": [
+      "Course Information",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>CS 112 Syllabus</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#counseling-services",
+    "href": "index.html#counseling-services",
+    "title": "CS 112 Syllabus",
+    "section": "Counseling Services",
+    "text": "Counseling Services\nIf you are feeling stressed, worried, or down during the semester, or if you notice signs of emotional distress in someone else, please reach out for support. Hood has many campus resources that are available to support you including:\n\nHood Counseling Services – open M-F, 8:30AM-5:00PM, Apple Resource building, 1st floor, Rooms A & C. Make your appointment online at hood.edu/counseling or drop in for a walk-in session. If you have questions about Counseling Services, email counselingservices@hood.edu\nNeighborHood Counseling Training Center (NCTC) - open M-Th, 12-8PM, Ruth Whitaker Holmes School of Behavioral Health, second floor. Make your appointment by emailing nctc@hood.edu. If you have questions about NCTC, email nctc@hood.edu. \n\nIf you or someone you know needs to talk to a counselor right now, text or call 9-8-8 for a free, confidential conversation with a trained counselor 24/7.",
+    "crumbs": [
+      "Course Information",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>CS 112 Syllabus</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#accessibility-services",
+    "href": "index.html#accessibility-services",
+    "title": "CS 112 Syllabus",
+    "section": "Accessibility Services",
+    "text": "Accessibility Services\nHood College is committed to reducing and/or removing barriers for students with disabilities. If you believe you need an accommodation to fully participate in this course, I encourage you to connect with accessibilityservices@hood.edu or to visit hood.edu/accessibility for more information. If you will be using accommodations in this class, please share your accommodation letter with me and contact me to discuss implementation of those accommodations.",
+    "crumbs": [
+      "Course Information",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>CS 112 Syllabus</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#title-ix",
+    "href": "index.html#title-ix",
+    "title": "CS 112 Syllabus",
+    "section": "Title IX",
+    "text": "Title IX\nHood College faculty are committed to helping create a safe and open learning environment for all students. If you (or someone you know) have experienced any form of sexual misconduct, including sexual assault, dating or domestic violence, or stalking, know that help and support are available. The College strongly encourages all members of the community to take action, seek support, and report incidents of sexual misconduct to the Title IX Coordinator. Please be aware that under Title IX of the Education Amendments of 1972, I am required to disclose information about such misconduct to the Title IX office. If you wish to speak to a confidential employee who does not have this reporting responsibility, you can contact the Dean of the Chapel (omalley@hood.edu), counseling services (counselingservices@hood.edu), or Frederick Health Services, 301-698-0182, option 1. For more information about reporting options and resources at Hood College and the community, please contact the Title IX Coordinator (titleIX@hood.edu).",
+    "crumbs": [
+      "Course Information",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>CS 112 Syllabus</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#hoods-commitment-to-its-core-values",
+    "href": "index.html#hoods-commitment-to-its-core-values",
+    "title": "CS 112 Syllabus",
+    "section": "Hood’s Commitment to its Core Values",
+    "text": "Hood’s Commitment to its Core Values\nIn accordance with Hood College’s four pillars (Hope, Opportunity, Obligation, and Democracy), the College is proud of its diverse community, and we are committed to cultivating and strengthening an inclusive, tolerant, multi-cultural, and intellectually open community with equal opportunity for all. By encouraging and celebrating our differences, we create an environment that promotes freedom of thought and academic excellence. It is our goal to have a respectful and nurturing academic community that affirms the inherent worth and dignity of every individual, and celebrates the diverse backgrounds of all students, faculty and staff. We will strive to value each person for their uniqueness and difference and to encourage all community members to reach their fullest potential.",
+    "crumbs": [
+      "Course Information",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>CS 112 Syllabus</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#student-success-services",
+    "href": "index.html#student-success-services",
+    "title": "CS 112 Syllabus",
+    "section": "Student Success Services",
+    "text": "Student Success Services\nYour success in this class matters to me, and I want us to work together to make sure you have the tools and support you need. To help with that, I use Blazer Navigate, a campus tool that allows faculty and staff to connect students with resources quickly when challenges arise. If I notice you may be having difficulty (such as with attendance, participation, or assignments/tests), I may send an Academic Alert through Blazer Navigate. This simply lets the right people, such as your academic advisor, the Student Success Center, your coach, the dean’s office, and/or other campus partners, know so we can support you.\nThese alerts are not disciplinary. They are an early way to connect you with people and resources who care about your success, before small challenges become bigger ones. If you receive a message from me or from one of these campus partners, please take a moment to reply so we can work together to help you stay on track and reach your goals at Hood College.",
+    "crumbs": [
+      "Course Information",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>CS 112 Syllabus</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#land-acknowledgement",
+    "href": "index.html#land-acknowledgement",
+    "title": "CS 112 Syllabus",
+    "section": "Land Acknowledgement",
+    "text": "Land Acknowledgement\nHood College acknowledges that it was established on lands in harmony with tribes of the Algonquian and Iroquois language families. Many tribes, including the Piscataway, Susquehannock, and Tuscarora tribes, passed through and resided in this region. Hood College recognizes this past and offers humble respect to the indigenous peoples of the past, present, and future connected to this place.",
+    "crumbs": [
+      "Course Information",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>CS 112 Syllabus</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#important-contacts",
+    "href": "index.html#important-contacts",
+    "title": "CS 112 Syllabus",
+    "section": "Important Contacts",
+    "text": "Important Contacts\nAssessment questions: Shaowei Wu, assessment@hood.edu\nCampus Bookstore: https://hood.ecampus.com/\nChapel:  Rev. Beth O’Malley, omalley@hood.edu\nCounseling Services: counselingservices@hood.edu\nAcademic Judicial Chair: Jolene Sanders, sandersj@hood.edu\nAssociate Provost and Dean of the Graduate School: Dr. April Boulton, boulton@hood.edu\nDean of Students: Dr. Demetrius Johnson, deanofstudents@hood.edu\nDean of Student Success: Lisa Copenhaver, studentsuccess@hood.edu\nIT Help Desk: helpdesk@hood.edu\nInstructional Technology: Jeff Welsh, welsh@hood.edu\nProvost: Dr. Paige Eager, provost@hood.edu",
+    "crumbs": [
+      "Course Information",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>CS 112 Syllabus</span>"
+    ]
+  },
+  {
+    "objectID": "Lectures/01_intro.html",
+    "href": "Lectures/01_intro.html",
+    "title": "2  Intro to Computer Music",
+    "section": "",
+    "text": "Topics",
+    "crumbs": [
+      "Lecture Notes",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Intro to Computer Music</span>"
+    ]
+  },
+  {
+    "objectID": "Lectures/01_intro.html#topics",
+    "href": "Lectures/01_intro.html#topics",
+    "title": "2  Intro to Computer Music",
+    "section": "",
+    "text": "The definition of computer music\nGe Wang Bio & TEDx Talk Video\nSociable Computer Music\nElectronic Music\nThe history of computer music\nHow computer music relates to music in general, and why we should study it",
+    "crumbs": [
+      "Lecture Notes",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Intro to Computer Music</span>"
+    ]
+  },
+  {
+    "objectID": "Lectures/01_intro.html#definitions-for-computer-music",
+    "href": "Lectures/01_intro.html#definitions-for-computer-music",
+    "title": "2  Intro to Computer Music",
+    "section": "Definitions for Computer Music",
+    "text": "Definitions for Computer Music\n\nCross-disciplinary pursuit reconciling the arts and sciences\nIncludes music that:\n\nInvolves a computer at some stage of its production\nIs only possible by using a computer\n\n\n\nExamples\n\nPlaying a CD or MP3 on a computer\nDownloading a song from the Internet\nRecording instruments using a computer\nWriting a computer program to generate sound\nPlaying a virtual instrument",
+    "crumbs": [
+      "Lecture Notes",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Intro to Computer Music</span>"
+    ]
+  },
+  {
+    "objectID": "Lectures/01_intro.html#ge-wang-bio",
+    "href": "Lectures/01_intro.html#ge-wang-bio",
+    "title": "2  Intro to Computer Music",
+    "section": "Ge Wang Bio",
+    "text": "Ge Wang Bio\n\nAssociate Professor at Stanford University’s Center for Computer Research in Music and Acoustics (CCRMA)\n\nReceived his B.S. in Computer Science in 2000 from Duke University\nPh.D. in Computer Science in 2008 from Princeton University\n\n\n\nSpecializes in artful design\n\nResearching programming languages and interactive software design for computer music\nInteraction design\nMobile music\nNew performance ensembles (laptop orchestras and mobile phone orchestras)\nHuman-computer interaction\n\n\nVisualization\nMusic game design\nAesthetics of technology-mediated design\nMethodologies for education at the intersection of art, engineering, and design\n\n\n\nAccomplishments\n\nAuthor and chief architect of the ChucK music programming language\nFounding director of\n\nStanford Laptop Orchestra (SLOrk)\nStanford Mobile Phone Orchestra (MoPhO)\n\n\n\nCo-director of the Princeton Laptop Orchestra (PLOrk)\nCo-founder (and founding Chief Creative) of the mobile music startup Smule (reaching over 200 million users)\nDesigner of Ocarina and Magic Piano for the iPhone\n2016 Guggenheim Fellow\n\n\n\nTEDX Talk – Computer Music",
+    "crumbs": [
+      "Lecture Notes",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Intro to Computer Music</span>"
+    ]
+  },
+  {
+    "objectID": "Lectures/01_intro.html#sociable-computer-music",
+    "href": "Lectures/01_intro.html#sociable-computer-music",
+    "title": "2  Intro to Computer Music",
+    "section": "Sociable Computer Music",
+    "text": "Sociable Computer Music\nUsing computing technology to facilitate social interaction and collaboration in music-making, performance, and sharing\n\nSocial music making\n\nMusic is to be shared\nCreating, composing, recording, performing\n\nInternet communities\n\nSocial interaction and communication\n\n\n\nNew music distribution routes and challenges\n\nSpotify, iTunes, Amazon, eMusic, YouTube, AI\nDRM (Digital Rights Management)\n\nUnited States’ Digital Millennium Copyright Act\nEuropean Union’s Copyright Directive\nProtection of copyrighted multimedia material",
+    "crumbs": [
+      "Lecture Notes",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Intro to Computer Music</span>"
+    ]
+  },
+  {
+    "objectID": "Lectures/01_intro.html#electronic-music",
+    "href": "Lectures/01_intro.html#electronic-music",
+    "title": "2  Intro to Computer Music",
+    "section": "Electronic Music",
+    "text": "Electronic Music\n\nPrimarily created with electronic musical instruments or electronic music technology\nElectromechanical vs electronic music production\n\n\nElectromechanical\n\n\n\n\n\n\nTelharmonium\n\n\n\n\n\n\n\nHammond organ\n\n\n\n\n\n\n\nElectric guitar\n\n\n\n\n\n\n\nElectronic\n\n\n\n\n\n\nTheremin\n\n\n\n\n\n\n\nSound synthesizer\n\n\n\n\n\n\n\nComputer",
+    "crumbs": [
+      "Lecture Notes",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Intro to Computer Music</span>"
+    ]
+  },
+  {
+    "objectID": "Lectures/01_intro.html#history-of-music",
+    "href": "Lectures/01_intro.html#history-of-music",
+    "title": "2  Intro to Computer Music",
+    "section": "History of Music",
+    "text": "History of Music\n\n\n\n\n\n\n\n\n\n\nHistory of Computer Music\n\n\n\n\n\n\n\n\n\n\nHow ENIAC Produced Sound\n \nSummary of Doornbusch (2017) by Gemini:\n\nENIAC had no sound card, digital-to-analog converter, or dedicated audio output. Instead, engineers discovered that its vacuum-tube circuits emitted audible electromagnetic interference (radio frequency noise) that could be picked up by an AM radio receiver placed near the machine.\n\n\nPitch control via loop timing: By writing carefully timed calculation loops, programmers controlled the exact frequency at which vacuum tubes switched on and off, producing square-wave-like buzzes at specific musical pitches.\n\n\nThe First Performance (~1948–1950): While working on ENIAC at the Aberdeen Proving Ground in Maryland, programmer Betty Holberton (one of the original six ENIAC programmers) wrote a routine to make the machine play musical tones through a nearby radio during a demonstration—predating Geoffrey Hill’s 1951 Colonel Bogey March on CSIRAC in Australia and Christopher Strachey’s 1951 God Save the King on the Ferranti Mark 1 in Manchester.\n\n\nUnlike the 1951 Ferranti Mark 1 recording (which was captured on an acetate disc by the BBC and still survives today), ENIAC’s musical output was never recorded, and its exact demonstration date is documented through oral histories rather than a single surviving audio artifact.",
+    "crumbs": [
+      "Lecture Notes",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Intro to Computer Music</span>"
+    ]
+  },
+  {
+    "objectID": "Lectures/01_intro.html#illiac-suite",
+    "href": "Lectures/01_intro.html#illiac-suite",
+    "title": "2  Intro to Computer Music",
+    "section": "Illiac Suite",
+    "text": "Illiac Suite\n\nLejaren Hiller, in collaboration with Leonard Issacson\nLater retitled String Quartet No. 4\n1957 composition for string quartet\n\n2 violins, viola, cello\n\nFirst score composed by an algorithm on an electronic computer\n\n\nIlliac Suite Algorithm\n\nGenerate: The ILLIAC I generated random integers representing pitches, rhythms, and dynamics.\nTest: Rule-checking subroutines evaluated those numbers against strict compositional constraints (such as species counterpoint rules or serial tone-row logic).\nAccept or Reject: Numbers passing the rules were punched onto paper tape; failing sequences were discarded and regenerated.\nTranscribe: Hiller and Isaacson manually transcribed the numerical teletype output into standard musical notation for human string players (two violins, viola, and cello).\n\n\n\nStructure of the Four Movements\nEach of the four movements was designed as a distinct scientific experiment in rule-based composition\n\nExperiment One\nExplores basic cantus firmus and two- and four-part strict first-species counterpoint rules (preventing parallel fifths/octaves and controlling consonance)\n\n\n\n\nExperiment Two\nBuilds four-voice counterpoint starting from random white-noise-like pitch distributions and progressively tightening harmonic and voice-leading rules until pure C-major consonance emerges\n\n\n\n\nExperiment Three\nShifts from Renaissance counterpoint to 20th-century modernist techniques, generating complex rhythms, dynamics, playing instructions (pizzicato, sul ponticello), and twelve-tone rows\n\n\n\n\nExperiment Four\nModels music purely through Markov chains (probabilistic transition tables), where each new interval depends statistically on the preceding intervals rather than classical counterpoint rules",
+    "crumbs": [
+      "Lecture Notes",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Intro to Computer Music</span>"
+    ]
+  },
+  {
+    "objectID": "Lectures/01_intro.html#first-computer-to-sing-daisy-bell",
+    "href": "Lectures/01_intro.html#first-computer-to-sing-daisy-bell",
+    "title": "2  Intro to Computer Music",
+    "section": "First computer to sing: Daisy Bell",
+    "text": "First computer to sing: Daisy Bell\n\n\nGemini summary of Kelly and Lochbaum (1962):\n\nThree figures collaborated to bring the vocal and musical parts together:\n\n\nJohn L. Kelly Jr. & Carol Lochbaum (Vocal Synthesis): Physicist John Kelly and programmer Carol Lochbaum wrote the vocal-tract simulation software on the IBM 7094, encoding the phonemes, pitch contours, and timing required to make the machine articulate the lyrics.\n\n\nMax Mathews (Musical Accompaniment): Father of computer music and creator of the MUSIC software family, Mathews programmed the harmonic accompaniment and arranged the two parts so the synthesized voice sang in sync with computer-generated instrumental backing.\n\n\nHow the Vocal Synthesis Worked: Unlike earlier computers that buzzed square waves through AM radios, the IBM 7094 generated true digital audio waveforms via a digital-to-analog converter (DAC) onto magnetic tape:\n\n\nArticulatory Vocal-Tract Modeling: Kelly and Lochbaum modeled the human vocal tract as a series of connected acoustic cylindrical tubes of varying cross-sectional areas (the Kelly–Lochbaum vocal tract model, still foundational in physical-modeling speech synthesis today).\n\n\nExcitation + Filtering: A glottal pulse train (controlling pitch) and noise generator (for consonants like s and t) fed through the digital tube filter, while vowel formants shifted dynamically across each syllable.\n\n\nBatch Punched-Card Processing: Nothing happened in real time—every note, vowel transition, and consonant duration had to be calculated offline from punched cards and written to digital tape before playback.\n\n\nConnection to 2001: A Space Odyssey\n\nScience-fiction author Arthur C. Clarke visited Bell Labs to see his friend John R. Pierce (1962)\nPierce played the IBM 7094 recording of Daisy Bell for Clarke\nClarke was struck by the eerie, plaintive quality of a machine singing a human love song (Pierce 1992)\n\nWrote it into his screenplay with Stanley Kubrick for 2001: A Space Odyssey (1968)\nThe dying HAL 9000 computer sings “Daisy, Daisy…” as astronaut Dave Bowman disconnects his higher memory banks",
+    "crumbs": [
+      "Lecture Notes",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Intro to Computer Music</span>"
+    ]
+  },
+  {
+    "objectID": "Lectures/01_intro.html#references",
+    "href": "Lectures/01_intro.html#references",
+    "title": "2  Intro to Computer Music",
+    "section": "References",
+    "text": "References\n\n\n\n\nDoornbusch, Paul. 2017. “Early Computer Music Experiments in Australia and England.” Organised Sound 22 (2): 297–307. https://doi.org/10.1017/S1355771817000206.\n\n\nKelly, John L., and Carol C. Lochbaum. 1962. “Speech Synthesis.” In Proceedings of the Fourth International Congress on Acoustics, 1–4. Copenhagen, Denmark.\n\n\nPierce, John R. 1992. The Science of Musical Sound. Rev. ed. New York: W.H. Freeman.",
+    "crumbs": [
+      "Lecture Notes",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Intro to Computer Music</span>"
+    ]
+  }
+]
